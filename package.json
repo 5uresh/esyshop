@@ -1,0 +1,23 @@
+{
+  "name": "esyshop",
+  "version": "1.0.0",
+  "description": "JVL code",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/5uresh/esyshop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/5uresh/esyshop/issues"
+  },
+  "homepage": "https://github.com/5uresh/esyshop#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
